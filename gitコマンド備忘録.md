@@ -5,5 +5,5 @@
 - 本来的な機能である過去のコミットの状態を復元する方法は以下の通り。
 `git checkout 4d63d4 復元するファイルのパス`  *4d63d4はコミットを指定するためのID
 
-## コミットIDを指定する方法
+#### コミットIDを指定する方法
 https://qiita.com/developer-kikikaikai/items/e62c912702a28ab07360
