@@ -9,4 +9,4 @@
 https://qiita.com/developer-kikikaikai/items/e62c912702a28ab07360
 
 # git restore
-- `git restore ファイル名`で直前のコミットの状態まで戻すことができる
+- `git restore ファイル名`　でワークツリーの変更を取り消す事ができる
