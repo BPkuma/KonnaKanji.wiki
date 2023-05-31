@@ -1,4 +1,4 @@
-# checkout
+# git checkout
 - 本来的な機能は「過去のコミットの状態を復元する」だった
 - しかしその機能の副産物としての「ブランチの切り替え」が最も使われる機能だった
 - アップデートでswitchが登場したことでブランチの切り替えはswitchを使うほうが直感的となった
@@ -7,3 +7,6 @@
 
 #### コミットIDを指定する方法
 https://qiita.com/developer-kikikaikai/items/e62c912702a28ab07360
+
+# git restore
+- `git restore ファイル名`で直前のコミットの状態まで戻すことができる
