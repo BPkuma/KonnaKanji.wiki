@@ -8,6 +8,9 @@
 #### コミットIDを指定する方法
 https://qiita.com/developer-kikikaikai/items/e62c912702a28ab07360
 
+# Hunkの破棄
+`git checkout -p ファイル名`
+
 # ワークツリーの変更を取り消す
 `git restore ファイル名`　
 
